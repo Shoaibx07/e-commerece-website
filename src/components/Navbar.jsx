@@ -41,7 +41,7 @@ const Dropdown = [
 const Navbar = () => {
     return (
         <div className="bg-brand-white  dark:bg-black    dark:text-brand-white duration-200 relative z-40 ">
-            <div className='py-2 px-15   flex items-center justify-between ' >
+            <div className='py-2 px-3 sm:px-15   flex items-center justify-between ' >
                 <div className="   gap-6 flex items-center ">
                     <div className="flex items-center   ">
                         <a

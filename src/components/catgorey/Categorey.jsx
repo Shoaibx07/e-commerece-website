@@ -9,8 +9,8 @@ import Button from '../shared/Button';
 const Categorey = () => {
   return (
     <div className='py-8 '>
-      <div className='max-auto  sm:px-15 px-4  '>
-        <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8  '>
+      <div className='mx-auto container sm:px-15 px-4  '>
+        <div className='grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 grid gap-8  '>
           {/* first col */}
           <div className='py-10  pl-5 bg-gradient-to-br from-black/90 to-black/70
       text-white  rounded-3xl relative h-[320px] flex items-end '>
@@ -52,7 +52,7 @@ const Categorey = () => {
             <img src={Image2} className='w-[320px] absolute right lg:top-[40px]'></img>
           </div>
           {/* third colum */}
-   <div className=' col-span-2 py-10 pl-5 bg-gradient-to-br from-primary/90 to-primary/90
+   <div className=' sm:col-span-2 py-10 pl-5 bg-gradient-to-br from-primary/90 to-primary/90
       text-white  rounded-3xl relative h-[320px] flex items-end '>
             <div>
               <div className='mb-4'>
@@ -69,7 +69,7 @@ const Categorey = () => {
               </div>
 
             </div>
-            <img src={Image3} className='w-[250px] absolute top-1/2  -translate-y-1/2 -right-0'></img>
+            <img src={Image3} className='md:w-[250px] w-[200px]  absolute top-1/2  -translate-y-1/2 -right-0'></img>
           </div>
 
 

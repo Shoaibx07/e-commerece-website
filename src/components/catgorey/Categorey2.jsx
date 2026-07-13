@@ -9,7 +9,7 @@ const Categorey2 = () => {
       <div className='max-auto  sm:px-15 px-4  '>
         <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8  '>
           {/* first col */}
-          <div className=' col-span-2 py-10 pl-5 bg-gradient-to-br from-gray-400/90 to-gray-100
+          <div className=' sm:col-span-2 py-10 pl-5 bg-gradient-to-br from-gray-400/90 to-gray-100
       text-white  rounded-3xl relative h-[320px] flex items-end '>
             <div>
               <div className='mb-4'>
@@ -26,7 +26,7 @@ const Categorey2 = () => {
               </div>
 
             </div>
-            <img src={Image1} className='w-[250px] absolute top-1/2  -translate-y-1/2 -right-0'></img>
+            <img src={Image1} className='md:w-[250px] w-[200px] absolute top-1/2  -translate-y-1/2 -right-0'></img>
           </div>
         
           {/* second colum */}
@@ -47,7 +47,7 @@ const Categorey2 = () => {
               </div>
 
             </div>
-            <img src={Image2} className='w-[340px] absolute bottom-0 top-0]'></img>
+            <img src={Image2} className='w-[250px] md:w-[300px] absolute bottom-0 top-0]'></img>
           </div>
           {/* third colum */}
    
