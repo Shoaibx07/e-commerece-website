@@ -1,8 +1,8 @@
 import React from 'react'
 import Slider from "react-slick";
-import headphone from "../../assets/hero/headphone.png"
-import vr from "../../assets/category/vr.png"
-import macbook from "../../assets/category/macbook.png"
+import headphone from "../../assets/hero/headphone.webp"
+import vr from "../../assets/category/vr.webp"
+import macbook from "../../assets/category/macbook.webp"
 import Button from '../shared/Button';
 const Herodata = [
     {

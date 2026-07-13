@@ -1,7 +1,7 @@
 import React from 'react'
-import Image1 from "../../assets/category/gaming.png";
-import Image2 from "../../assets/category/vr.png";
-import Image3 from "../../assets/category/speaker.png";
+import Image1 from "../../assets/category/gaming.webp";
+import Image2 from "../../assets/category/vr.webp";
+import Image3 from "../../assets/category/speaker.webp";
 import Button from '../shared/Button';
 const Categorey2 = () => {
   return (

@@ -1,7 +1,7 @@
 import React from 'react'
-import Image1 from "../../assets/category/earphone.png";
-import Image2 from "../../assets/category/watch.png";
-import Image3 from "../../assets/category/macbook.png";
+import Image1 from "../../assets/category/earphone.webp";
+import Image2 from "../../assets/category/watch.webp";
+import Image3 from "../../assets/category/macbook.webp";
 import Button from '../shared/Button';
 
 

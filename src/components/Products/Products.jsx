@@ -1,13 +1,13 @@
 import React from 'react'
 import Heading from '../shared/Heading'
 import Productscard from './Productscard'
-import Img1 from "../../assets/product/p-1.jpg";
-import Img2 from "../../assets/product/p-2.jpg";
-import Img3 from "../../assets/product/p-3.jpg";
-import Img4 from "../../assets/product/p-4.jpg";
-import Img5 from "../../assets/product/p-5.jpg";
-import Img6 from "../../assets/product/p-9.jpg";
-import Img7 from "../../assets/product/p-7.jpg";
+import Img1 from "../../assets/product/p-1.webp";
+import Img2 from "../../assets/product/p-2.webp";
+import Img3 from "../../assets/product/p-3.webp";
+import Img4 from "../../assets/product/p-4.webp";
+import Img5 from "../../assets/product/p-5.webp";
+import Img6 from "../../assets/product/p-9.webp";
+import Img7 from "../../assets/product/p-7.webp";
 
 
 const ProductsData=[

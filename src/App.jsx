@@ -5,10 +5,10 @@ import Categorey from './components/catgorey/Categorey'
 import Categorey2 from './components/catgorey/Categorey2'
 import Services from './components/Services/Services'
 import Banner from './components/banner/Banner'
-import headphone from './assets/hero/headphone.png'
+import headphone from './assets/hero/headphone.webp'
 import Products from './components/Products/Products'
 import Heading from './components/shared/Heading'
-import smartwatch2 from "./assets/category/smartwatch2-removebg-preview.png"
+import smartwatch2 from "./assets/category/smartwatch2-removebg-preview.webp"
 import Blogs from './components/blogs/Blogs'
 import Partners from './components/Partners/Partners'
 import Footer from './components/footer/Footer'
